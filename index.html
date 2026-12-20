@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="PROMOX helps brands grow with creative digital marketing, product advertising and business promotion.">
+  <title>PROMOX — Grow Your Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080811;--panel:#11111f;--panel2:#171529;--text:#f7f5ff;--muted:#aaa7bf;--purple:#9b72ff;--pink:#e879f9;--line:rgba(190,164,255,.17);--glow:0 0 55px rgba(139,92,246,.18)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 80% 5%,rgba(118,65,210,.15),transparent 28%),radial-gradient(circle at 5% 45%,rgba(92,45,155,.10),transparent 25%)}
+    a{color:inherit;text-decoration:none}.container{width:min(1140px,90%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:100;background:rgba(8,8,17,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font:700 28px "Space Grotesk",sans-serif;letter-spacing:-1.5px}.logo span{color:var(--purple)}
+    .navlinks{display:flex;align-items:center;gap:28px}.navlinks a{font-size:13px;color:#d4d0e4;transition:.25s}.navlinks a:hover{color:var(--pink)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:999px;padding:12px 21px;font-weight:700;font-size:13px;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer}
+    .nav-cta,.btn.primary{background:linear-gradient(110deg,#8054ed,#b16bfa);color:white;box-shadow:0 8px 28px rgba(139,92,246,.22)}
+    .btn.secondary{border-color:rgba(196,181,253,.35);background:rgba(255,255,255,.035);color:white}
+    .btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(139,92,246,.3)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px;font-size:20px}
+    .hero{position:relative;padding:112px 0 100px;text-align:center;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+    .hero:before{width:380px;height:380px;background:rgba(128,75,230,.13);top:0;left:50%;transform:translateX(-50%);filter:blur(65px)}
+    .hero-inner{position:relative;z-index:1;max-width:850px;margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(255,255,255,.035);padding:7px 13px;border-radius:99px;color:#d8caff;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:#b794ff;border-radius:50%;box-shadow:0 0 12px #b794ff}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12}
+    h1{font-size:clamp(43px,7.5vw,82px);letter-spacing:-4px;margin:25px 0 20px}
+    .gradient{background:linear-gradient(100deg,#c4a7ff,#f0a5fa 55%,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+    .hero-note{margin-top:48px;color:#8f8aa5;font-size:12px;letter-spacing:1px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+    .stat{padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(18,17,34,.65)}
+    .stat strong{display:block;font:700 27px "Space Grotesk";color:#d6c2ff}.stat span{font-size:12px;color:var(--muted)}
+    section{padding:88px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+    .kicker{color:#c2a6ff;font-size:11px;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+    h2{font-size:clamp(30px,4.5vw,46px);letter-spacing:-1.5px;margin:12px 0}
+    .section-head p,.about-copy p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .visual-panel{min-height:330px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#21163d,#11111f 65%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:var(--glow)}
+    .orbit{width:210px;height:210px;border:1px solid rgba(194,166,255,.45);border-radius:50%;display:grid;place-items:center;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(194,166,255,.22);border-radius:50%}
+    .orbit:before{inset:22px}.orbit:after{inset:-22px}
+    .orbit-logo{font:700 42px "Space Grotesk";color:#d6c2ff;text-shadow:0 0 35px #8b5cf6}
+    .float-chip{position:absolute;padding:9px 13px;background:#211a37;border:1px solid var(--line);border-radius:12px;font-size:12px;color:#e8dcff;box-shadow:var(--glow)}
+    .chip-one{top:18%;left:9%}.chip-two{right:8%;top:27%}.chip-three{bottom:17%;left:18%}
+    .about-copy h2{text-align:left}.about-copy p{margin:17px 0}
+    .checklist{list-style:none;margin:22px 0;display:grid;gap:12px}.checklist li{color:#ddd8ed;font-size:14px}.checklist li:before{content:"✓";color:#c4a7ff;margin-right:10px;font-weight:bold}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:27px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(27,24,47,.95),rgba(15,15,27,.95));transition:.3s;position:relative;overflow:hidden}
+    .card:hover{transform:translateY(-7px);border-color:rgba(181,145,255,.55);box-shadow:var(--glow)}
+    .card-icon{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:rgba(157,117,255,.14);font-size:24px;margin-bottom:20px}
+    .card h3{font-size:19px;margin-bottom:10px}.card p{color:var(--muted);font-size:13px}
+    .service-link{display:inline-block;margin-top:18px;color:#c8adff;font-size:12px;font-weight:700}
+    .band{background:linear-gradient(110deg,rgba(104,64,180,.18),rgba(219,112,239,.08));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .ad-panel{padding:52px 28px;text-align:center;border:1px dashed rgba(193,163,255,.45);border-radius:24px;background:radial-gradient(ellipse at top,rgba(124,74,207,.2),transparent 70%),#11101d}
+    .ad-panel p{color:var(--muted);max-width:600px;margin:12px auto 24px}
+    .packages .card{display:flex;flex-direction:column;align-items:flex-start}
+    .plan-label{font-size:10px;letter-spacing:2px;color:#c5a9ff;font-weight:700}
+    .packages h3{font-size:23px;margin:12px 0}.packages .card p{min-height:48px}
+    .packages .btn{margin-top:22px}
+    .featured{border-color:#a77aff;box-shadow:0 0 35px rgba(139,92,246,.15)}
+    .popular{position:absolute;right:17px;top:17px;background:#8b5cf6;color:white;border-radius:99px;padding:5px 9px;font-size:9px;font-weight:700;letter-spacing:1px}
+    .faq-list{max-width:780px;margin:auto;display:grid;gap:12px}
+    .faq-item{border:1px solid var(--line);border-radius:14px;background:rgba(20,19,35,.8);overflow:hidden}
+    .faq-q{width:100%;background:none;border:0;color:white;padding:19px 20px;text-align:left;font:600 15px "DM Sans";display:flex;justify-content:space-between;cursor:pointer}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:13px;padding:0 20px}
+    .faq-item.open .faq-a{max-height:150px;padding:0 20px 19px}.faq-q span{color:#c5a9ff;font-size:20px}
+    .contact-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;padding:35px;border:1px solid rgba(173,133,255,.3);border-radius:24px;background:linear-gradient(130deg,#21163b,#11111f 65%);box-shadow:var(--glow)}
+    .contact-info h2{text-align:left}.contact-info p{color:var(--muted);margin:12px 0 24px}
+    .contact-detail{padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;color:#e4def2;overflow-wrap:anywhere}
+    .contact-detail a{color:#d2baff}
+    .contact-form{display:grid;gap:13px}
+    .contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:14px 15px;border-radius:10px;border:1px solid var(--line);background:#0d0d19;color:white;font:13px "DM Sans";outline:none}
+    .contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{border-color:#a78bfa;box-shadow:0 0 0 3px rgba(167,139,250,.1)}
+    .contact-form textarea{min-height:110px;resize:vertical}.contact-form select option{background:#11111f}
+    .form-note{font-size:11px;color:#928da6}
+    footer{padding:35px 0;background:#06060d;border-top:1px solid var(--line);text-align:center;color:#8f8ba1;font-size:12px}
+    footer .logo{color:white;margin-bottom:8px}
+    .whatsapp{position:fixed;right:22px;bottom:22px;width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#20c968;color:white;font-size:26px;z-index:90;box-shadow:0 8px 25px rgba(32,201,104,.3);transition:.25s}
+    .whatsapp:hover{transform:translateY(-4px) scale(1.04)}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    .backtop{position:fixed;left:22px;bottom:25px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#171529;color:white;display:none;place-items:center;z-index:80;cursor:pointer}
+    .backtop.show{display:grid}
+    @media(max-width:850px){.navlinks{gap:16px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{gap:25px}.contact-box{grid-template-columns:1fr}}
+    @media(max-width:650px){
+      .nav{height:68px}.menu-btn{display:block}.nav-cta{display:none}
+      .navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 5%;background:#0d0c19;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      .navlinks.open{display:flex}.hero{padding:82px 0 65px}h1{letter-spacing:-2.5px}
+      section{padding:65px 0}.stats{gap:8px}.stat{padding:14px 8px}.stat strong{font-size:21px}.stat span{font-size:10px}
+      .about-grid,.cards{grid-template-columns:1fr}.visual-panel{min-height:280px}.contact-box{padding:23px 18px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="PROMOX home">PRO<span>MO</span>X.</a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="eyebrow"><i class="dot"></i> Your growth. Our mission.</div>
+        <h1>MAKE YOUR BRAND<br><span class="gradient">IMPOSSIBLE TO IGNORE.</span></h1>
+        <p>We turn bold ideas into memorable digital experiences. Promote your products, grow your audience and put your business in the spotlight with PROMOX.</p>
+        <div class="hero-actions"><a class="btn primary" href="#services">Explore our services <span>↗</span></a><a class="btn secondary" href="#contact">Start a project</a></div>
+        <div class="hero-note">CREATIVE THINKING&nbsp; • &nbsp;SMART PROMOTION&nbsp; • &nbsp;REAL CONNECTIONS</div>
+        <div class="stats">
+          <div class="stat"><strong>01</strong><span>One clear goal: your growth</span></div>
+          <div class="stat"><strong>360°</strong><span>Creative promotion approach</span></div>
+          <div class="stat"><strong>24/7</strong><span>Your brand's online presence</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="visual-panel reveal" aria-label="PROMOX brand graphic">
+          <div class="orbit"><div class="orbit-logo">P.</div></div>
+          <div class="float-chip chip-one">✦ Creative ideas</div><div class="float-chip chip-two">↗ Brand growth</div><div class="float-chip chip-three">◎ Digital reach</div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="kicker">Who we are</div><h2>Big ideas deserve<br><span class="gradient">a bigger audience.</span></h2>
+          <p>PROMOX is a digital promotion and advertising platform built to help businesses, creators and entrepreneurs present what they do to the world.</p>
+          <p>From product campaigns to social media presence, we focus on clear communication, creative presentation and helping your brand stand out.</p>
+          <ul class="checklist"><li>Creative and professional brand presentation</li><li>Promotional content for digital platforms</li><li>Campaign ideas shaped around your goals</li></ul>
+          <a class="btn secondary" href="#contact">Tell us your idea ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">What we do</div><h2>Everything your brand needs to <span class="gradient">get noticed.</span></h2><p>Smart, creative promotional services designed to give your business a stronger digital presence.</p></div>
+        <div class="cards">
+          <article class="card reveal"><div class="card-icon">📱</div><h3>Social Media Marketing</h3><p>Creative promotional campaigns and content ideas for your social media presence.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+          <article class="card reveal"><div class="card-icon">🛍️</div><h3>Product Advertising</h3><p>Showcase your products with engaging promotional concepts and clear messaging.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+          <article class="card reveal"><div class="card-icon">🏢</div><h3>Business Promotion</h3><p>Present your company, shop or service with a polished digital identity.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+          <article class="card reveal"><div class="card-icon">🎬</div><h3>Video Advertising</h3><p>Make your message memorable with short-form video promotion concepts.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+          <article class="card reveal"><div class="card-icon">✦</div><h3>Digital Branding</h3><p>Build a consistent brand look and a stronger first impression online.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+          <article class="card reveal"><div class="card-icon">📢</div><h3>Sponsored Ads</h3><p>Explore advertising placements and promotional opportunities for your business.</p><a class="service-link" href="#contact">Discuss this service ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="ads">
+      <div class="container">
+        <div class="ad-panel reveal"><div class="kicker">Your brand belongs in the spotlight</div><h2>Ready to get <span class="gradient">seen?</span></h2><p>Feature your business, product or service with PROMOX. Tell us what you want to promote and we'll discuss a suitable campaign.</p><a class="btn primary" href="#contact">Book an advertisement ↗</a></div>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Flexible promotion plans</div><h2>Choose your <span class="gradient">starting point.</span></h2><p>Every business has different goals. Contact us for a package shaped around your needs and budget.</p></div>
+        <div class="cards">
+          <article class="card reveal"><div class="plan-label">01 / GET STARTED</div><h3>STARTER</h3><p>A simple promotional presentation for a product, service or small business.</p><a class="btn secondary" href="#contact" data-plan="Starter">Request a quote ↗</a></article>
+          <article class="card featured reveal"><div class="popular">POPULAR</div><div class="plan-label">02 / LEVEL UP</div><h3>PROFESSIONAL</h3><p>Enhanced promotional content and a more complete brand presentation.</p><a class="btn primary" href="#contact" data-plan="Professional">Request a quote ↗</a></article>
+          <article class="card reveal"><div class="plan-label">03 / GO BIG</div><h3>PREMIUM</h3><p>A customized promotional campaign built around your business goals.</p><a class="btn secondary" href="#contact" data-plan="Premium">Request a quote ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">Good to know</div><h2>Frequently asked <span class="gradient">questions.</span></h2><p>A few quick answers before we get your project moving.</p></div>
+        <div class="faq-list">
+          <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What can PROMOX promote? <span>＋</span></button><div class="faq-a">We can discuss promotion for products, services, shops, businesses and creator brands, subject to suitability.</div></div>
+          <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How do I get a price? <span>＋</span></button><div class="faq-a">Send us your requirements through the contact form. We'll receive your message in WhatsApp so we can discuss the details and quote.</div></div>
+          <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can I request a custom package? <span>＋</span></button><div class="faq-a">Yes. Choose “Custom” in the contact form and tell us what you have in mind.</div></div>
+          <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How do I start? <span>＋</span></button><div class="faq-a">Fill in the contact form below and press “Send on WhatsApp”. Your messaging app will open with your project details ready to send.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-info"><div class="kicker">Let's connect</div><h2>Have a brand to <span class="gradient">grow?</span></h2><p>Tell us a little about your project. Let's explore how PROMOX can help you get noticed.</p>
+            <div class="contact-detail">✉️ &nbsp; Email<br><a href="mailto:kamranmadni33@gmail.com">kamranmadni33@gmail.com</a></div>
+            <div class="contact-detail">💬 &nbsp; WhatsApp<br><a href="https://wa.me/923148598928" target="_blank" rel="noopener">+92 314 8598928</a></div>
+            <div class="contact-detail">◷ &nbsp; Response<br>Message us anytime</div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input id="name" name="name" placeholder="Your name" autocomplete="name" required>
+            <input id="email" name="email" type="email" placeholder="Email address (optional)" autocomplete="email">
+            <select id="service" name="service"><option value="General inquiry">What do you want to promote?</option><option>Social Media Marketing</option><option>Product Advertising</option><option>Business Promotion</option><option>Video Advertising</option><option>Digital Branding</option><option>Sponsored Ads</option><option>Custom Package</option></select>
+            <textarea id="message" name="message" placeholder="Tell us about your business or project..." required></textarea>
+            <button class="btn primary" type="submit">Send on WhatsApp ↗</button>
+            <div class="form-note">This form opens WhatsApp with your message. It does not submit or store data on this website.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><div class="logo">PRO<span>MO</span>X.</div><p>Creative promotion. Stronger digital presence.</p><p style="margin-top:12px">© <span id="year"></span> PROMOX. All rights reserved.</p></div></footer>
+  <a class="whatsapp" href="https://wa.me/923148598928" target="_blank" rel="noopener" aria-label="Chat with PROMOX on WhatsApp">✆</a>
+  <button class="backtop" id="backtop" aria-label="Back to top">↑</button>
+
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰';});
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq-item');const open=item.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.querySelector('span').textContent=open?'−':'＋';}));
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const backtop=document.getElementById('backtop');
+    window.addEventListener('scroll',()=>backtop.classList.toggle('show',window.scrollY>500));
+    backtop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    document.querySelectorAll('[data-plan]').forEach(link=>link.addEventListener('click',()=>{document.getElementById('service').value=link.dataset.plan+' package';}));
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const service=document.getElementById('service').value;
+      const message=document.getElementById('message').value.trim();
+      const text=`Hello PROMOX!%0A%0AMy name: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email||'Not provided')}%0AService: ${encodeURIComponent(service)}%0AProject details: ${encodeURIComponent(message)}`;
+      window.open('https://wa.me/923148598928?text='+text,'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
